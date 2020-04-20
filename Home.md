@@ -5,7 +5,7 @@ Welcome to the Tesla wiki!
 ## https://www.youtube.com/watch?v=PSoLD9mVXTA
 
 ## Algorithm:
-##    A* Algorithm: 
+# A* Algorithm: 
 ## https://www.geeksforgeeks.org/a-search-algorithm
 ## https://en.wikipedia.org/wiki/A*_search_algorithm
 
